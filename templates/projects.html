@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Laiba Khalid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="{{ url_for('home') }}" class="nav-logo">laiba<span>.</span>khalid</a>
+    <button class="nav-toggle" aria-label="Toggle menu">≡</button>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('about') }}">About</a></li>
+      <li><a href="{{ url_for('projects') }}" class="active">Projects</a></li>
+      <li><a href="{{ url_for('contact') }}">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="section" style="padding-top:64px;">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Featured Work</div>
+        <h2>Internship: Meeting Minutes Document Creator</h2>
+      </div>
+
+      <div class="card feature-project">
+        <div>
+          <div class="mono muted" style="font-size:13px; margin-bottom:10px;">Software Development Intern · 2 Weeks, 2026</div>
+          <p style="max-width:70ch;">
+            Developed a full-stack web application from scratch using Python (Flask) and SQLite, under the
+            guidance of Reporting Officer Rabiya Zia, that allows users to create, manage, and export
+            professional meeting minutes.
+          </p>
+        </div>
+        <div>
+          <h3 style="font-size:16px; font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.05em; color:var(--text-muted);">Highlights</h3>
+          <ul>
+            <li>Secure user authentication with hashed passwords, session management, and change-password functionality.</li>
+            <li>Relational database schema (Users, Meetings, Attendees, Agenda Items, Action Items, Attachments) via Flask-SQLAlchemy.</li>
+            <li>Full CRUD for meetings — create, view, edit, duplicate, publish, delete.</li>
+            <li>Dynamic dashboard analytics: total/draft/published counts with keyword search.</li>
+            <li>Agenda management with reordering, attendee duplicate-entry validation, and prioritized action items with due dates.</li>
+            <li>Secure file attachment uploads with file-type and size validation.</li>
+            <li>Automated document generation — exports to Word (.docx) and PDF using python-docx and ReportLab.</li>
+            <li>Version-controlled with Git and published to GitHub, with complete SRS documentation, ER diagram, and user manual.</li>
+          </ul>
+          <div>
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Flask-SQLAlchemy</span>
+            <span class="tag">python-docx</span>
+            <span class="tag">ReportLab</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Academic &amp; Personal Projects</div>
+        <h2>Machine learning practice</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Spam Email Classification System</h3>
+          <p class="muted">
+            A machine learning model for spam email detection, built end-to-end: data preprocessing,
+            text vectorization, and model training on labeled email data.
+          </p>
+          <div>
+            <span class="tag amber">Python</span>
+            <span class="tag amber">Scikit-learn</span>
+            <span class="tag amber">Text Vectorization</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Basic Machine Learning Projects</h3>
+          <p class="muted">
+            A series of smaller exercises focused on data cleaning and dataset preparation —
+            the groundwork every ML pipeline depends on.
+          </p>
+          <div>
+            <span class="tag amber">Pandas</span>
+            <span class="tag amber">NumPy</span>
+            <span class="tag amber">Data Cleaning</span>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:24px; font-size:14px;">
+        More projects and source code coming soon — check back or reach out for the latest on GitHub.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <div class="mono muted">© 2026 Laiba Khalid</div>
+    <ul class="footer-links">
+      <li><a href="mailto:laibakhalid1425@gmail.com">Email</a></li>
+      <li><a href="{{ url_for('contact') }}">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

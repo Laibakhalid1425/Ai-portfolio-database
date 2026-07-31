@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Laiba Khalid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="{{ url_for('home') }}" class="nav-logo">laiba<span>.</span>khalid</a>
+    <button class="nav-toggle" aria-label="Toggle menu">≡</button>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('about') }}" class="active">About</a></li>
+      <li><a href="{{ url_for('projects') }}">Projects</a></li>
+      <li><a href="{{ url_for('contact') }}">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="section" style="padding-top:64px;">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">About</div>
+        <h2>Motivated, detail-oriented, and hands-on with AI</h2>
+      </div>
+      <p style="max-width:70ch; font-size:17px;">
+        I'm a BS Artificial Intelligence student at the University of Haripur with a strong foundation
+        in programming, machine learning, and web development. I recently completed a hands-on internship
+        building a full-stack Flask web application, where I gained practical experience in backend
+        development, database design, authentication, and document automation. I'm passionate about AI
+        and software development, with a strong willingness to learn and contribute in professional environments.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Education</div>
+        <h2>Academic background</h2>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Expected Graduation: 2027</div>
+        <h3>Bachelor of Science in Artificial Intelligence</h3>
+        <p class="muted">University of Haripur — Haripur, Pakistan</p>
+        <div style="margin-top:12px;">
+          <span class="tag">Artificial Intelligence</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Deep Learning</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Data Structures &amp; Algorithms</span>
+          <span class="tag">Database Systems</span>
+          <span class="tag">Web Engineering</span>
+          <span class="tag">Programming Fundamentals</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Technical Skills</div>
+        <h2>What I work with</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card skill-group">
+          <h4>Programming Languages</h4>
+          <span class="tag">Python</span>
+          <span class="tag">C++</span>
+          <span class="tag">JavaScript (Basic)</span>
+        </div>
+        <div class="card skill-group">
+          <h4>Web Development</h4>
+          <span class="tag">Flask</span>
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">Jinja2</span>
+          <span class="tag">React.js (Basic)</span>
+          <span class="tag">Responsive Design</span>
+        </div>
+        <div class="card skill-group">
+          <h4>Database &amp; Backend</h4>
+          <span class="tag">SQLite</span>
+          <span class="tag">Flask-SQLAlchemy</span>
+          <span class="tag">RESTful Routing</span>
+          <span class="tag">Session Auth</span>
+        </div>
+        <div class="card skill-group">
+          <h4>AI / ML</h4>
+          <span class="tag amber">ML Fundamentals</span>
+          <span class="tag amber">Data Preprocessing</span>
+          <span class="tag amber">Model Training</span>
+          <span class="tag amber">NumPy</span>
+          <span class="tag amber">Pandas</span>
+          <span class="tag amber">Scikit-learn</span>
+        </div>
+        <div class="card skill-group">
+          <h4>Tools &amp; Technologies</h4>
+          <span class="tag">VS Code</span>
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">Jupyter Notebook</span>
+          <span class="tag">MS Office</span>
+        </div>
+        <div class="card skill-group">
+          <h4>Soft Skills</h4>
+          <span class="tag">Problem Solving</span>
+          <span class="tag">Team Collaboration</span>
+          <span class="tag">Communication</span>
+          <span class="tag">Time Management</span>
+          <span class="tag">Quick Learning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul style="padding-left:18px; color:var(--text-muted); margin:0;">
+            <li>AI for Beginners — HP LIFE (HP Foundation)</li>
+            <li>Critical Thinking in the AI Era — HP LIFE (HP Foundation)</li>
+            <li>Introduction to Cybersecurity Awareness — HP LIFE (HP Foundation)</li>
+            <li>Web Development Course — Coursera</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="contact-line"><span class="k">English</span><span>Professional Working Proficiency</span></div>
+          <div class="contact-line"><span class="k">Urdu</span><span>Native Proficiency</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <div class="mono muted">© 2026 Laiba Khalid</div>
+    <ul class="footer-links">
+      <li><a href="mailto:laibakhalid1425@gmail.com">Email</a></li>
+      <li><a href="{{ url_for('contact') }}">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

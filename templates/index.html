@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laiba Khalid — AI &amp; Machine Learning</title>
+<meta name="description" content="Laiba Khalid — BS Artificial Intelligence student, University of Haripur. Building ML models and full-stack web applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="{{ url_for('home') }}" class="nav-logo">laiba<span>.</span>khalid</a>
+    <button class="nav-toggle" aria-label="Toggle menu">≡</button>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}" class="active">Home</a></li>
+      <li><a href="{{ url_for('about') }}">About</a></li>
+      <li><a href="{{ url_for('projects') }}">Projects</a></li>
+      <li><a href="{{ url_for('contact') }}">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">BS Artificial Intelligence · University of Haripur</div>
+        <h1>I build systems that learn — and the software that puts them in front of people.</h1>
+        <p class="lead">Laiba Khalid. 7th-semester AI student with hands-on experience shipping a full-stack Flask application and training ML models from raw data to working classifier.</p>
+        <div class="hero-actions">
+          <a href="{{ url_for('projects') }}" class="btn btn-primary">View Projects</a>
+          <a href="{{ url_for('contact') }}" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="terminal-dot red"></span>
+          <span class="terminal-dot yellow"></span>
+          <span class="terminal-dot green"></span>
+          <span class="terminal-title">python3 — laiba.py</span>
+        </div>
+        <div class="terminal-body"
+             id="terminal-body"
+             data-lines='[
+               ">>> import laiba as dev",
+               ">>> dev.role",
+               "\u0027AI & ML Enthusiast, BS AI Student\u0027",
+               "",
+               ">>> dev.currently_building",
+               "\u0027Full-stack Flask app + ML classifiers\u0027",
+               "",
+               ">>> dev.stack",
+               "[\u0027Python\u0027, \u0027Flask\u0027, \u0027scikit-learn\u0027, \u0027SQL\u0027, \u0027JS\u0027]",
+               "",
+               ">>> dev.status",
+               "\u0027Open to internships & collaborations\u0027"
+             ]'>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-row">
+      <div>
+        <div class="stat-num">2027</div>
+        <div class="stat-label">Expected Graduation</div>
+      </div>
+      <div>
+        <div class="stat-num">1</div>
+        <div class="stat-label">Full-Stack Internship</div>
+      </div>
+      <div>
+        <div class="stat-num">4</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+      <div>
+        <div class="stat-num">8</div>
+        <div class="stat-label">Core AI/CS Courses</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Snapshot</div>
+        <h2>Where AI theory meets shipped code</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Machine Learning</h3>
+          <p class="muted">Data preprocessing, text vectorization, and model training — applied in a working spam email classifier.</p>
+        </div>
+        <div class="card">
+          <h3>Full-Stack Development</h3>
+          <p class="muted">Built and shipped a Flask + SQLite web app with authentication, CRUD, and automated document generation.</p>
+        </div>
+        <div class="card">
+          <h3>Software Engineering</h3>
+          <p class="muted">Version control with Git, relational schema design, and complete project documentation (SRS, ER diagrams, user manuals).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <div class="mono muted">© 2026 Laiba Khalid</div>
+    <ul class="footer-links">
+      <li><a href="mailto:laibakhalid1425@gmail.com">Email</a></li>
+      <li><a href="{{ url_for('contact') }}">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

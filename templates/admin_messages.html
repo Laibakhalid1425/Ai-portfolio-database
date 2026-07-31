@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Messages — Admin</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main>
+  <section class="section" style="padding-top:64px;">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Admin</div>
+        <h2>Saved Contact Messages</h2>
+      </div>
+
+      {% if messages|length == 0 %}
+        <p class="muted">No messages yet. Submit the contact form to see one appear here.</p>
+      {% endif %}
+
+      {% for m in messages %}
+      <div class="card" style="margin-bottom:16px;">
+        <div class="contact-line"><span class="k">Name</span><span>{{ m.name }}</span></div>
+        <div class="contact-line"><span class="k">Email</span><span>{{ m.email }}</span></div>
+        <div class="contact-line"><span class="k">Date</span><span>{{ m.created_at }}</span></div>
+        <p style="margin-top:12px;">{{ m.message }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+</main>
+</body>
+</html>
